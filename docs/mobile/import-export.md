@@ -18,7 +18,8 @@
 
 将打开所选文件。
 
-> 也可以从上下文菜单重命名、删除或复制文件。
+!!! info
+    也可以从上下文菜单重命名、删除或复制文件。
 
 ![](images/11_01_866f25b4.png)
 
@@ -39,7 +40,8 @@
 
 从文件管理应用等选择用「VoiSona」打开电脑版或其他设备创建的 .tsmsln 文件，该文件就会添加到起始画面的文件列表中。
 
-> 在 Galaxy（Samsung）设备的「我的文件」应用中，可能无法使用 VoiSona 打开 .tsmsln 文件。这种情况下请参阅[这里](faq.md#android)。
+!!! info
+    在 Galaxy（Samsung）设备的「我的文件」应用中，可能无法使用 VoiSona 打开 .tsmsln 文件。这种情况下请参阅[这里](faq.md#android)。
 
 ## 导入文件
 
@@ -53,24 +55,25 @@
 
 ![](images/11_02_28c610af.png)
 
-> 选择 MIDI、CCS 或 tssln 文件时会显示导入设置画面。
+!!! info
+    选择 MIDI、CCS 或 tssln 文件时会显示导入设置画面。
 
-> 可导入的文件格式
-
-- **CCS**：CeVIO Creative Studio、CeVIO AI 以工程为单位保存的文件。有多条轨道时可以选择要读取的轨道。
-- **CCST**：CeVIO Creative Studio、CeVIO AI 以轨道为单位保存的文件。
-- **MusicXML**：MusicXML 格式的乐谱数据文件。也支持压缩格式（.mxl）。
-- **MIDI**：MIDI 格式的音乐数据文件。有多条轨道时可以选择要读取的轨道。
-- **tssprj**：VoiSona 专用格式的工程文件。
-- **tssln**：电脑版 VoiSona 专用格式的工程文件。有多条轨道时可以选择要读取的轨道。无法读取音频轨道。
-- **UST**：UTAU 的歌唱数据文件。
-- **SVP**：Synthesizer V 的工程文件。
+!!! info "可导入的文件格式"
+    - **CCS**：CeVIO Creative Studio、CeVIO AI 以工程为单位保存的文件。有多条轨道时可以选择要读取的轨道。
+    - **CCST**：CeVIO Creative Studio、CeVIO AI 以轨道为单位保存的文件。
+    - **MusicXML**：MusicXML 格式的乐谱数据文件。也支持压缩格式（.mxl）。
+    - **MIDI**：MIDI 格式的音乐数据文件。有多条轨道时可以选择要读取的轨道。
+    - **tssprj**：VoiSona 专用格式的工程文件。
+    - **tssln**：电脑版 VoiSona 专用格式的工程文件。有多条轨道时可以选择要读取的轨道。无法读取音频轨道。
+    - **UST**：UTAU 的歌唱数据文件。
+    - **SVP**：Synthesizer V 的工程文件。
 
 ## 读取音频文件
 
 独立运行时，可以将音频文件读入音频轨道。
 
-> 轻点切换图标可以显示或隐藏音频轨道。
+!!! info
+    轻点切换图标可以显示或隐藏音频轨道。
 
 ![](images/11_03_7ea8247d.png)
 
@@ -84,7 +87,8 @@
 
 ![](images/11_05_3df350fc.png)
 
-> 轻点「上下文菜单」按钮可以切换静音、调整音量和删除音频。
+!!! info
+    轻点「上下文菜单」按钮可以切换静音、调整音量和删除音频。
 
 ![](images/11_06_0d3ed84b.png)
 
@@ -105,15 +109,15 @@
 
 ![](images/11_08_db427512.png)
 
-> 独立启动一次 VoiSona 后，iOS/iPadOS 的「文件」应用中就会显示「VoiSona」文件夹。
+!!! info
+    独立启动一次 VoiSona 后，iOS/iPadOS 的「文件」应用中就会显示「VoiSona」文件夹。
 
 ![](images/11_09_96a0f791.png)
 
-> 可导出的文件格式
-
-- **TSSPRJ**：VoiSona 专用格式的工程文件。也会保存所选的声库。
-- **CCS**：CeVIO Creative Studio、CeVIO AI 的工程文件。
-- **CCST**：CeVIO Creative Studio、CeVIO AI 的工程文件。
-- **XML**：MusicXML 格式的乐谱数据文件。不输出调整参数等。
-- **MIDI**：MIDI 格式的音乐数据文件。不输出调整参数等。
-- **WAV**：合成声音的波形。勾选「将时机信息输出为文本」还可以同时输出 Lab 文件。
+!!! info "可导出的文件格式"
+    - **TSSPRJ**：VoiSona 专用格式的工程文件。也会保存所选的声库。
+    - **CCS**：CeVIO Creative Studio、CeVIO AI 的工程文件。
+    - **CCST**：CeVIO Creative Studio、CeVIO AI 的工程文件。
+    - **XML**：MusicXML 格式的乐谱数据文件。不输出调整参数等。
+    - **MIDI**：MIDI 格式的音乐数据文件。不输出调整参数等。
+    - **WAV**：合成声音的波形。勾选「将时机信息输出为文本」还可以同时输出 Lab 文件。

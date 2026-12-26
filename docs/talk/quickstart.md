@@ -52,7 +52,8 @@
 
 ![](images/talk_quickstart_bc21b8c4.png)
 
-> 有关单句播放、播放范围和循环播放，请参阅[播放台词](playback.md)。
+!!! info
+    有关单句播放、播放范围和循环播放，请参阅[播放台词](playback.md)。
 
 11. 如果未显示面板，点击「参数」按钮，拖动「SPD」「VOL」「PIT」「INTO」「ALP」「HUS」滑块。
 
