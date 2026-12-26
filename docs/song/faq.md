@@ -14,9 +14,9 @@ Apple 芯片 Mac 上，请在 Logic Pro 中开启「使用 Rosetta 打开」后�
 
 ---
 
-Q：GarageBand 提示需要降低安全设置，该怎么办？
+Q：在 GarageBand 中使用 VoiSona 时，显示「需要降低安全设置」。
 
-根据官方手册，这是 GarageBand 加载插件时的确认提示。选择「降低安全设置」可允许加载 VoiSona。该选项仅影响 GarageBand 的插件加载设置，不会修改整个 Mac 的安全设置。重装 GarageBand 或更新 macOS 后可能再次出现提示。
+这是 GarageBand 显示的确认信息。选择「降低安全设置」可允许加载 VoiSona。该选项仅影响 GarageBand 的插件加载设置，不会修改整个 Mac 的安全设置。重装 GarageBand 或更新 macOS 后可能再次出现提示。
 
 ## 登录
 
@@ -26,7 +26,7 @@ Q：显示「登录失败。(403)」无法登录。
 
 请确认电子邮箱地址和密码后重新尝试登录。
 
-如需重置密码，请在[此处](https://voisona.com/)输入注册的电子邮箱地址并发送。
+如需重置密码，请在[此处](https://voisona.com/users/password/reset/)输入注册的电子邮箱地址并发送。
 
 您将收到一封密码重置邮件，请按照指引重新设置密码。
 
@@ -54,7 +54,7 @@ Q：想退订声库。
 
 在合约期内，请按以下步骤预约退订：
 
-1. 登录 [LICENSE](https://voisona.com/users/login/?next=/license/) 页面。
+1. 登录 [LICENSE](https://voisona.com/license/) 页面。
 2. 选择合约中的声库。
 3. 点击页面下方的「月费计划、年费计划的退订预约」栏中的「退订预约」按钮。
 
@@ -142,24 +142,24 @@ Q：在 Logic Pro 中使用 VoiSona Song ARA Plugin (ARA) 时，编辑音符或�
 
 Q：可以在几台设备上使用？
 
-PC 版和 iOS/iPadOS/Android 版合计最多可在 3 台设备上激活（注册使用）。
+PC 版和 iOS/iPadOS 版合计最多可在 3 台设备上激活（注册使用）。
 
 !!! info
-      最多可以注册 2 台 Windows/macOS 电脑和 2 台 iOS/iPadOS/Android 智能手机或平板电脑，但可激活设备总数的上限为 3 台。
+      最多可以注册 2 台 Windows/macOS 电脑和 2 台 iOS/iPadOS 智能手机或平板电脑，但可激活设备总数的上限为 3 台。
 
-如需更换使用的设备，请在 [ACCOUNT](https://voisona.com/users/login/?next=/account/) 页面解除当前注册设备的激活。
+如需更换使用的设备，请在 [ACCOUNT](https://voisona.com/account/) 页面解除当前注册设备的激活。
 
 ---
 
 Q：想更改登录密码。
 
-请在 [ACCOUNT](https://voisona.com/users/login/?next=/account/) 页面的「更改密码」处更改。
+请在 [ACCOUNT](https://voisona.com/account/) 页面的「更改密码」处更改。
 
 ---
 
 Q：想删除账户。
 
-如需删除账户，请在[此处](https://voisona.com/users/login/?next=/users/inactive/)办理。
+如需删除账户，请在[此处](https://voisona.com/users/inactive/)办理。
 
 持有付费授权的用户则无法在此页删除。
 
@@ -171,7 +171,7 @@ Q：同时使用「VoiSona」和「VoiSona Talk」时激活失败。
 
 同时使用「VoiSona」和「VoiSona Talk」时，请将两者更新到最新版本。
 
-更新后仍激活失败时，请在 [ACCOUNT](https://voisona.com/users/login/?next=/account/) 页面解除旧的激活信息。
+更新后仍激活失败时，请在 [ACCOUNT](https://voisona.com/account/) 页面解除旧的激活信息。
 
 !!! info
       新版本中硬件信息的获取方式已变更。
@@ -182,4 +182,4 @@ Q：想使用「波形生成器 Prototype A」。
 
 日语声库「知声」中作为实验功能搭载的「波形生成器 Prototype A」随着「知声」2.0 版本的发布已完成其使命，在 1.8.x 的歌曲编辑器之后不再搭载。
 
-如需重现过去使用「波形生成器 Prototype A」制作的语音波形，请从[此处](https://voisona.com/)下载 1.8.2 的歌曲编辑器。
+如需重现过去使用「波形生成器 Prototype A」制作的语音波形，请从[此处](https://voisona.com/song/download/previous/)下载 1.8.2 的歌曲编辑器。

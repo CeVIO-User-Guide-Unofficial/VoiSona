@@ -1,31 +1,58 @@
-原文：[VoiSonaを起動する](https://manual.voisona.com/ja/song/ios/2b6e9bc7efb180b79667d628ee5ffd6f)
+# [启动 VoiSona](https://manual.voisona.com/ja/song/ios/2b6e9bc7efb180b79667d628ee5ffd6f)
 
----
+可以通过以下两种方式使用 VoiSona。
 
-# 启动 VoiSona
+## 独立使用 VoiSona {#standalone}
 
-## 独立运行
+安装后即可启动并使用 VoiSona。
 
-从 [App Store](https://apps.apple.com/jp/app/voisona/id6478200421) 或 [Google Play](https://play.google.com/store/apps/details?id=com.technospeech.voisona) 安装 VoiSona。轻点主屏幕或应用列表中的图标。阅读使用条款，同意后轻点「同意并启动应用」。在起始页轻点「＋新建工程」进入编辑器。独立运行无需安装 DAW。
+即使没有 DAW（数字音频工作站），也可以轻松使用。
 
-![首次启动与新建工程（1）](images/14_01_fcf26a6a.png)
+1. 根据所用的操作系统安装「VoiSona」应用。
 
-![首次启动与新建工程（2）](images/14_02_5c84bf2a.png)
+- iOS/iPadOS：[https://apps.apple.com/jp/app/voisona/id6478200421](https://apps.apple.com/jp/app/voisona/id6478200421)
+- Android：[https://play.google.com/store/apps/details?id=com.technospeech.voisona](https://play.google.com/store/apps/details?id=com.technospeech.voisona)
 
-![首次启动与新建工程（3）](images/14_03_044e2617.png)
+2. 轻点主屏幕或应用列表中的应用图标，启动「VoiSona」。
 
-## 在 GarageBand 中作为 AU 乐器使用（iOS、iPadOS）
+3. 如果同意使用条款，轻点「同意并启动应用」。
 
-先安装 VoiSona，再打开 GarageBand。轻点「＋」创建乐曲，选择「Audio Unit 扩展」，然后选择 **VoiSona Song Editor**。
+![](images/14_01_fcf26a6a.png)
 
-![在 GarageBand 中添加乐器（4）](images/14_04_42c4126a.png)
+4. 在起始画面轻点「＋新建工程」。
 
-![在 GarageBand 中添加乐器（5）](images/14_05_14ccd6ef.png)
+将显示 VoiSona 的编辑画面。
 
-![在 GarageBand 中添加乐器（6）](images/14_06_ab55da89.png)
+![](images/14_02_5c84bf2a.png)
 
-轻点图中红框标出的图标，展开 VoiSona 编辑界面。
+![](images/14_03_044e2617.png)
 
-![打开插件编辑器（7）](images/14_07_33c4ce5f.png)
+## 作为乐器插件使用（iOS/iPadOS）
 
-![打开插件编辑器（8）](images/14_08_1acf524d.png)
+如果有 DAW，可以将 VoiSona 作为 Audio Units（AU）乐器插件使用。
+
+下面以 GarageBand 为例介绍使用方法。
+
+1. 从[这里](https://apps.apple.com/jp/app/voisona/id6478200421)安装「VoiSona」应用。
+
+2. 启动 GarageBand。
+
+3. 轻点「＋」（创建乐曲）。
+
+![](images/14_04_42c4126a.png)
+
+4. 轻点「Audio Unit 扩展」。
+
+![](images/14_05_14ccd6ef.png)
+
+5. 轻点「VoiSona Song Editor」。
+
+![](images/14_06_ab55da89.png)
+
+6. 轻点红框中的图标。
+
+将显示 VoiSona 的编辑画面。
+
+![](images/14_07_33c4ce5f.png)
+
+![](images/14_08_1acf524d.png)

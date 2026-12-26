@@ -1,61 +1,119 @@
-原文：[ファイルを開く・保存する](https://manual.voisona.com/ja/song/ios/2b6e9bc7efb18016a80cc039be7c4402)
+# [打开与保存文件](https://manual.voisona.com/ja/song/ios/2b6e9bc7efb18016a80cc039be7c4402)
 
----
+可以读取 VoiSona 或其他应用创建的文件，也可以导出正在编辑的数据。
 
-# 打开与保存文件
+## 新建工程
 
-## 新建、打开与保存工程
+新建工程并开始编辑。
 
-在起始页轻点「新建工程」，或轻点文件列表中的工程继续编辑。通过上下文菜单可重命名、删除或复制工程。
+1. 轻点起始画面的「新建工程」。
 
-![工程列表和上下文菜单](images/11_01_866f25b4.png)
+将创建新工程。
 
-移动版工程的扩展名为 **.tsmsln**。回到起始页、切到后台或正常退出应用时会自动保存，无需手动保存。
+## 打开文件（.tsmsln）
 
-| 系统 | 工程位置 | 导出位置 |
-| --- | --- | --- |
-| iOS / iPadOS | 文件 → 我的 iPhone 或 iPad → VoiSona → Projects | 文件 → 浏览 → VoiSona |
-| Android | Documents → VoiSona → Projects | Documents → VoiSona → Export |
+可以打开已保存的文件继续编辑。
 
-在文件管理器中选择用 VoiSona 打开其他设备制作的 `.tsmsln`，工程便会加入起始页列表。三星设备无法打开时请看[常见问题](faq.md)。在 iOS 上至少独立启动一次应用，文件夹才会显示。
+1. 在起始画面的文件列表中轻点要打开的文件。
+
+将打开所选文件。
+
+> 也可以从上下文菜单重命名、删除或复制文件。
+
+![](images/11_01_866f25b4.png)
+
+## 保存文件（.tsmsln）
+
+编辑内容会在特定时机自动保存，无需手动保存。
+
+自动保存的时机如下。
+
+- 应用转入后台时（回到主屏幕时）
+- 返回起始画面时
+- 完全退出应用时
+
+也可以在设备的文件管理应用中查看已保存的工程文件。
+
+- iOS/iPadOS：打开「文件」应用，进入「我的 iPhone（或 iPad）」>「VoiSona」>「Projects」文件夹。
+- Android：打开设备的文件管理应用，进入「Documents」>「VoiSona」>「Projects」文件夹。
+
+从文件管理应用等选择用「VoiSona」打开电脑版或其他设备创建的 .tsmsln 文件，该文件就会添加到起始画面的文件列表中。
+
+> 在 Galaxy（Samsung）设备的「我的文件」应用中，可能无法使用 VoiSona 打开 .tsmsln 文件。这种情况下请参阅[这里](faq.md#android)。
 
 ## 导入文件
 
-轻点「菜单 → 导入」并选择文件。选择 MIDI、CCS 或 TSSLN 时会出现导入设置，可以指定要读取的轨道。
+可以导入其他工程或其他应用程序创建的文件。
 
-![导入设置](images/11_02_28c610af.png)
+1. 轻点「菜单」按钮，选择「导入」。
 
-| 格式 | 读取的内容 |
-| --- | --- |
-| CCS / CCST | CeVIO Creative Studio 或 CeVIO AI 的工程或单轨数据 |
-| MusicXML / MXL | 未压缩或压缩的乐谱 |
-| MIDI | 音乐事件，可选择轨道 |
-| TSSPRJ / TSSLN | VoiSona 工程。电脑版 TSSLN 的音频轨道无法导入 |
-| UST / SVP | UTAU 歌唱数据或 Synthesizer V 工程 |
+2. 选择文件。
 
-## 读取音频
+将显示导入文件的内容。
 
-独立运行时，点切换图标显示音频轨道，轻点轨道上的「＋」并选择文件。打开轨道的上下文菜单可以静音、调节音量或移除音频。
+![](images/11_02_28c610af.png)
 
-![显示音频轨道并载入文件（3）](images/11_03_7ea8247d.png)
+> 选择 MIDI、CCS 或 tssln 文件时会显示导入设置画面。
 
-![显示音频轨道并载入文件（4）](images/11_04_f219fcea.png)
+> 可导入的文件格式
 
-![显示音频轨道并载入文件（5）](images/11_05_3df350fc.png)
+- **CCS**：CeVIO Creative Studio、CeVIO AI 以工程为单位保存的文件。有多条轨道时可以选择要读取的轨道。
+- **CCST**：CeVIO Creative Studio、CeVIO AI 以轨道为单位保存的文件。
+- **MusicXML**：MusicXML 格式的乐谱数据文件。也支持压缩格式（.mxl）。
+- **MIDI**：MIDI 格式的音乐数据文件。有多条轨道时可以选择要读取的轨道。
+- **tssprj**：VoiSona 专用格式的工程文件。
+- **tssln**：电脑版 VoiSona 专用格式的工程文件。有多条轨道时可以选择要读取的轨道。无法读取音频轨道。
+- **UST**：UTAU 的歌唱数据文件。
+- **SVP**：Synthesizer V 的工程文件。
 
-![显示音频轨道并载入文件（6）](images/11_06_0d3ed84b.png)
+## 读取音频文件
+
+独立运行时，可以将音频文件读入音频轨道。
+
+> 轻点切换图标可以显示或隐藏音频轨道。
+
+![](images/11_03_7ea8247d.png)
+
+1. 轻点音频轨道上的「＋」按钮。
+
+![](images/11_04_f219fcea.png)
+
+2. 选择文件。
+
+音频文件将被读入。
+
+![](images/11_05_3df350fc.png)
+
+> 轻点「上下文菜单」按钮可以切换静音、调整音量和删除音频。
+
+![](images/11_06_0d3ed84b.png)
 
 ## 导出文件
 
-轻点「菜单 → 导出」，填写文件名并选择格式，再轻点「导出」。
+可以导出文件，供其他工程或其他应用程序使用。
 
-![设置导出文件（7）](images/11_07_1d899158.png)
+1. 轻点「菜单」按钮，选择「导出」。
 
-![设置导出文件（8）](images/11_08_db427512.png)
+![](images/11_07_1d899158.png)
 
-![设置导出文件（9）](images/11_09_96a0f791.png)
+2. 在设置画面指定文件名、文件格式等，轻点「导出」。
 
-- **TSSPRJ** 保留 VoiSona 工程及选用的声库。
-- **CCS / CCST** 供 CeVIO Creative Studio 和 CeVIO AI 使用。
-- **XML / MIDI** 导出乐谱或音乐事件，不含调声参数。
-- **WAV** 导出合成音频。勾选「将时机信息输出为文本」可同时生成 Lab 文件。
+导出的文件将保存在以下位置。
+
+- iOS/iPadOS：「文件」应用中「浏览」下的「VoiSona」文件夹
+- Android：设备文件管理应用中的「Documents」>「VoiSona」>「Export」文件夹
+
+![](images/11_08_db427512.png)
+
+> 独立启动一次 VoiSona 后，iOS/iPadOS 的「文件」应用中就会显示「VoiSona」文件夹。
+
+![](images/11_09_96a0f791.png)
+
+> 可导出的文件格式
+
+- **TSSPRJ**：VoiSona 专用格式的工程文件。也会保存所选的声库。
+- **CCS**：CeVIO Creative Studio、CeVIO AI 的工程文件。
+- **CCST**：CeVIO Creative Studio、CeVIO AI 的工程文件。
+- **XML**：MusicXML 格式的乐谱数据文件。不输出调整参数等。
+- **MIDI**：MIDI 格式的音乐数据文件。不输出调整参数等。
+- **WAV**：合成声音的波形。勾选「将时机信息输出为文本」还可以同时输出 Lab 文件。

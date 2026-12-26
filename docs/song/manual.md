@@ -6,8 +6,6 @@
 
 ![VoiSona Song](images/song_manual_95f71b0e.png)
 
-本页介绍 Windows 和 macOS 版。手机和平板请参阅 [Song 移动版](../mobile/manual.md)。
-
 ## 目录
 
 1. [快速入门指南](quickstart.md)
@@ -17,6 +15,6 @@
 5. [选择声库](select-voice.md)
 6. [编辑乐谱](edit-score.md)
 7. [调整参数](adjust-params.md)
-8. [打开、保存与导入导出文件](import-export.md)
+8. [打开与保存文件](import-export.md)
 9. [更改环境设置](settings.md)
 10. [常见问题](faq.md)
