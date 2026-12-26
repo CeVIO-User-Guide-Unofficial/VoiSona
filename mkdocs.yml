@@ -47,6 +47,7 @@ extra_css:
 # Extensions
 markdown_extensions:
   - abbr
+  - sane_lists
   - attr_list
   - admonition
   - def_list
@@ -88,7 +89,7 @@ plugins:
 # Contents
 nav:
   - 首页: index.md
-  - VoiSona Song:
+  - VoiSona Song 电脑版:
     - 用户指南: song/manual.md
     - 快速入门: song/quickstart.md
     - 安装 VoiSona: song/install.md
@@ -97,17 +98,31 @@ nav:
     - 选择声库: song/select-voice.md
     - 编辑乐谱: song/edit-score.md
     - 调整参数: song/adjust-params.md
-    - 导入与导出: song/import-export.md
+    - 打开与保存文件: song/import-export.md
     - 环境设置: song/settings.md
     - 常见问题: song/faq.md
+  - VoiSona Song 移动版:
+    - 用户指南: mobile/manual.md
+    - 快速入门: mobile/quickstart.md
+    - 启动 VoiSona: mobile/launch.md
+    - 登录: mobile/login.md
+    - 选择声库: mobile/select-voice.md
+    - 编辑乐谱: mobile/edit-score.md
+    - 调整参数: mobile/adjust-params.md
+    - 打开与保存文件: mobile/import-export.md
+    - 环境设置: mobile/settings.md
+    - 常见问题: mobile/faq.md
   - VoiSona Talk:
     - 用户指南: talk/manual.md
     - 快速入门: talk/quickstart.md
-    - 安装 VoiSona: talk/install.md
+    - 安装 VoiSona Talk: talk/install.md
     - 登录: talk/login.md
+    - 新建、打开与保存工程: talk/project.md
     - 选择声库: talk/select-voice.md
     - 输入台词: talk/enter-sentence.md
-    - 编辑台词: talk/edit-sentence.md
+    - 播放台词: talk/playback.md
+    - 编辑台词（日语声库）: talk/edit-sentence.md
+    - 编辑台词（英语声库）: talk/edit-english.md
     - 调整参数: talk/adjust-params.md
     - 导入与导出: talk/import-export.md
     - 环境设置: talk/settings.md

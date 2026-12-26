@@ -15,6 +15,6 @@
 5. [选择声库](select-voice.md)
 6. [编辑乐谱](edit-score.md)
 7. [调整参数](adjust-params.md)
-8. [导入与导出文件](import-export.md)
+8. [打开与保存文件](import-export.md)
 9. [更改环境设置](settings.md)
 10. [常见问题](faq.md)

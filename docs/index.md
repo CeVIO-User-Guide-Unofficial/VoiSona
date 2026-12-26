@@ -17,7 +17,8 @@ VoiSona 是基于最新的 AI 技术，逼真地再现人声的声音合成软�
 
 该指南依日语原版分为多个软件、多个章节。
 
-- [Song 用户指南](song/manual.md) — 歌唱编辑器的完整使用说明
+- [Song 电脑版](song/manual.md)
+- [Song 移动版](mobile/manual.md)
 - [Talk 用户指南](talk/manual.md) — 朗读编辑器的完整使用说明
 
 ## 其他

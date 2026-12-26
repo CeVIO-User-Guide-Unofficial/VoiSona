@@ -1,4 +1,4 @@
-原文：[REST API チュートリアル](https://manual.voisona.com/en/talk/pc/2b6e9bc7efb18014b922c93fcaa8aac4)
+原文：[REST API チュートリアル](https://manual.voisona.com/ja/talk/pc/2b6e9bc7efb180ea86ccc6c7347e9ca6)
 
 ---
 

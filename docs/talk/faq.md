@@ -1,4 +1,4 @@
-原文：[よくある質問](https://manual.voisona.com/en/talk/pc/2b6e9bc7efb18021a08add839530c198)
+原文：[よくある質問](https://manual.voisona.com/ja/talk/pc/2b6e9bc7efb180a8a38df55be9e80371)
 
 ---
 
@@ -53,13 +53,14 @@ Q：无法下载声库。
 
 ---
 
-Q：选择声库时出现错误信息。
-
-请点击声库版本号右侧的「删除声音」按钮后，再重新下载。
-
----
-
 ## 其他
+
+Q：能否更改导出 WAV 的采样率？
+
+不能。无论音频设备的采样率如何，WAV 文件始终以 48 kHz 导出。量化位数可在[环境设置](settings.md)的「默认设置」标签中设置。
+
+请参阅本手册的[导入与导出文件](import-export.md)。
+
 
 Q：可以在几台设备上使用？
 
@@ -68,9 +69,9 @@ PC 版和 iOS/iPadOS 版（仅歌唱）合计最多可在 3 台设备上激活�
 !!! info
       最多可以注册 2 台 Windows/macOS 电脑和 2 台 iOS/iPadOS 智能手机或平板电脑，但可激活设备总数的上限为 3 台。
 
-如需更换使用的设备，请在 [ACCOUNT](https://voisona.com/users/login/?next=/account/) 页面解除当前注册设备的激活。
-
 ---
+
+如需更换使用的设备，请在 ACCOUNT 页面解除当前注册设备的激活。
 
 Q：想更改登录密码。
 
