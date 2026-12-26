@@ -6,18 +6,19 @@
 
 VoiSona 是基于最新的 AI 技术，逼真地再现人声的声音合成软件系列。
 
-- VoiSona Song 能合成高质量的歌声。支持 Windows、macOS、iOS 和 iPadOS 平台，可作为 VSTi/Audio Units (AU) 插件在 DAW 中使用，也可独立运行。
+- VoiSona Song 能合成高质量的歌声。电脑版支持 Windows 和 macOS，可独立运行或作为插件使用。移动版支持 iOS、iPadOS 和 Android，其中 iOS 和 iPadOS 也支持 AU 乐器插件。
 - VoiSona Talk 能合成高质量的朗读语音。支持 Windows 和 macOS 系统。
 
-本网站为 VoiSona 用户指南的非官方译文，因为[官方手册](https://manual.voisona.com/)虽然详尽，但仅提供了日语和英语版本。
+本网站为 VoiSona 用户指南的非官方译文，因为[官方手册](https://manual.voisona.com/ja)虽然详尽，但仅提供了日语和英语版本。
 
 本网站不隶属于 Techno-Speech。
 
 ## 浏览该网页
 
-该指南依日语原版分为多个软件、多个章节。
+日文原版分为 [Song](https://manual.voisona.com/ja/song) 和 [Talk](https://manual.voisona.com/ja/talk) 两部分。请按使用的平台选择中文指南。
 
-- [Song 用户指南](song/manual.md) — 歌唱编辑器的完整使用说明
+- [Song 电脑版](song/manual.md) — Windows 和 macOS 独立应用、乐器插件与 ARA
+- [Song 移动版](mobile/manual.md) — iOS、iPadOS 和 Android 触屏操作与文件管理
 - [Talk 用户指南](talk/manual.md) — 朗读编辑器的完整使用说明
 
 ## 其他

@@ -1,4 +1,4 @@
-原文：<https://manual.voisona.com/en/talk/pc/2b6e9bc7efb1801794b5df6c00b8da70>
+原文：[VoiSona Talkをインストールする](https://manual.voisona.com/ja/talk/pc/2b6e9bc7efb1805e9f9ac5be520d023a)
 
 ---
 

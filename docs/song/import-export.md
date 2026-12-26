@@ -1,10 +1,25 @@
-原文：[ファイルをインポート・エクスポートする](https://manual.voisona.com/ja/song/pc/2b6e9bc7efb1807daf26f729d3dac3a9)
+原文：[ファイルを開く・保存する](https://manual.voisona.com/ja/song/pc/2b6e9bc7efb1807daf26f729d3dac3a9)
 
 ---
 
-# 导入与导出文件
+# 打开、保存与导入导出文件
 
 可以读取 VoiSona 或其他应用程序创建的文件，也可以将编辑中的数据导出。
+
+## 新建工程
+
+在独立应用中选择「文件 → 新建工程」。新建或打开其他工程时，如果当前工程有修改，会提示是否保存。
+
+## 打开工程
+
+选择「文件 → 打开」，选中 **.tssln** 工程并点击「打开」，即可继续编辑。
+
+## 保存工程
+
+选择「文件 → 保存」或「另存为」，按提示指定目录和文件名。所有轨道会保存到同一个 **.tssln** 文件中。
+
+!!! warning "移动工程时请一并移动音频"
+    工程只记录音频文件的位置。复制、移动或分享工程时，请带上原始音频并保持相对目录结构，否则重新打开时音频轨道会无法读取。
 
 ## 导入文件
 
@@ -14,9 +29,10 @@
       - CCS：以 CeVIO Creative Studio、CeVIO AI 的项目为单位保存的文件。当有多个轨道时可以选择要读取的轨道。
       - CCST：以 CeVIO Creative Studio、CeVIO AI 的轨道为单位保存的文件。
       - MIDI：MIDI 格式的音乐数据文件。当有多个轨道时可以选择要读取的轨道。
-      - Music XML：Music XML 格式的乐谱数据文件。
+      - Music XML：MusicXML 乐谱，也支持压缩格式 .mxl。
       - tssprj：VoiSona 独有的项目文件格式。
-      - tsmsln：iOS/iPadOS 版 VoiSona 独有的项目文件格式。
+      - tsmsln：移动版 VoiSona 独有的项目文件格式。
+      - SVP：Synthesizer V 工程文件。
       - UST：UTAU 的歌唱数据文件。
 
 ### 在独立应用中导入
@@ -94,8 +110,8 @@
       - 混音 WAV 导出：将所有轨道合成为一个 WAV 格式文件输出。
       - CCS：CeVIO Creative Studio、CeVIO AI 的项目文件。将所有轨道合成为一个文件输出。
       - MIDI：MIDI 格式的音乐数据文件。将所有轨道合成为一个文件输出。不会输出调整参数。
-      - tsmsln：iOS/iPadOS 版 VoiSona 独有的项目文件。输出选中的轨道。会同时保存为轨道分配的声库。
-      - tssprj：VoiSona 独有的项目文件。输出选中的轨道。会同时保存为轨道分配的声库。
-      - CCST：CeVIO Creative Studio、CeVIO AI 的轨道文件。输出选中的轨道。
-      - MusicXML：Music XML 格式的乐谱数据文件。输出选中的轨道。不会输出调整参数。
-      - WAV：合成语音波形。输出选中的轨道。勾选「将时间信息作为文本输出」可同时输出 Lab 文件。
+      - tsmsln：[移动版工程](../mobile/import-export.md)。选择一条歌唱轨道和一个音频事件，也可将音频事件设为「无」。保留选用的声库。
+      - tssprj：VoiSona 工程，仅导出一条歌唱轨道。会同时保存为轨道分配的声库。
+      - CCST：CeVIO Creative Studio、CeVIO AI 的轨道文件，仅导出一条歌唱轨道。
+      - MusicXML：MusicXML 乐谱，仅导出一条歌唱轨道。不会输出调整参数。
+      - WAV：合成语音波形，可选择多条轨道。勾选「将时间信息作为文本输出」可同时输出 Lab 文件。

@@ -54,7 +54,7 @@
     ![颤音区域](images/song_quickstart_Creating_Your_First_Song_13.png)
     
     !!! info
-        您可以在此区域中调整振幅和周期等。详细操作方法请参阅[调整颤音](adjust-params.md#_11)。
+        您可以在此区域中调整振幅和周期等。详细操作方法请参阅[调整颤音](adjust-params.md#vibrato)。
 
 20. 选择菜单栏的「文件」>「导出」>「WAV...」。
     ![导出WAV](images/song_quickstart_Creating_Your_First_Song_14.png)

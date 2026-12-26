@@ -14,6 +14,10 @@ Apple 芯片 Mac 上，请在 Logic Pro 中开启「使用 Rosetta 打开」后�
 
 ---
 
+Q：GarageBand 提示需要降低安全设置，该怎么办？
+
+根据官方手册，这是 GarageBand 加载插件时的确认提示。选择「降低安全设置」可允许加载 VoiSona。该选项仅影响 GarageBand 的插件加载设置，不会修改整个 Mac 的安全设置。重装 GarageBand 或更新 macOS 后可能再次出现提示。
+
 ## 登录
 
 Q：显示「登录失败。(403)」无法登录。
@@ -138,10 +142,10 @@ Q：在 Logic Pro 中使用 VoiSona Song ARA Plugin (ARA) 时，编辑音符或�
 
 Q：可以在几台设备上使用？
 
-PC 版和 iOS/iPadOS 版合计最多可在 3 台设备上激活（注册使用）。
+PC 版和 iOS/iPadOS/Android 版合计最多可在 3 台设备上激活（注册使用）。
 
 !!! info
-      最多可以注册 2 台 Windows/macOS 电脑和 2 台 iOS/iPadOS 智能手机或平板电脑，但可激活设备总数的上限为 3 台。
+      最多可以注册 2 台 Windows/macOS 电脑和 2 台 iOS/iPadOS/Android 智能手机或平板电脑，但可激活设备总数的上限为 3 台。
 
 如需更换使用的设备，请在 [ACCOUNT](https://voisona.com/users/login/?next=/account/) 页面解除当前注册设备的激活。
 

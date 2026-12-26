@@ -1,4 +1,4 @@
-原文：<https://manual.voisona.com/en/talk/pc/29ae9bc7efb180a8a1cae9f34bef1c72>
+原文：[クイックスタートガイド](https://manual.voisona.com/ja/talk/pc/29ae9bc7efb180078af5d7bb9fcabede)
 
 ---
 
@@ -8,7 +8,7 @@
 
 1. [安装 VoiSona Talk](install.md)。
 2. 启动 VoiSona Talk。
-3. 输入注册时使用的电子邮箱和密码，然后点击「OK」。
+3. 输入注册时使用的电子邮箱和密码，然后点击「登录」。
    ![登录画面](images/talk_quickstart_5350c6d9.png)
 4. 点击显示「选择声库」的区域。  
    声库选择画面将显示出来。
@@ -31,7 +31,7 @@
 10. 点击「参数」按钮。  
    全局参数面板将显示出来。
 11. 拖动「SPD」「VOL」「PIT」「INTO」「ALP」「HUS」的滑块。  
-   这些参数将应用于全部台词。
+   这些参数作用于当前整句台词。
    ![全局参数](images/talk_quickstart_dda69d1c.png)
 12. 在「ACC」调整画面中点击音拍。  
    将会更改重音位置。
@@ -51,3 +51,5 @@
    ![导出菜单](images/talk_quickstart_4b0e425e.png)
 19. 选择保存位置，输入文件名，点击「保存」。  
    WAV 文件将会保存到指定位置。
+
+要单独试听一句、指定范围或循环，请看[播放台词](playback.md)。继续编辑前可将轨道和台词[保存为工程](project.md)。
